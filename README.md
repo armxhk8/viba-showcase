@@ -37,17 +37,19 @@ Flutter app (Dart)
   └── Firebase Data Connect    — structured data layer
 ```
 
-
-<img width="1080" height="2400" alt="Screenshot_2026-12-11-13-17-47-64_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/2d9443d4-8851-46d2-86c2-712a3a9bb8dd" />
-
-<img width="1080" height="2400" alt="Screenshot_2026-12-11-13-17-40-53_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/1f62f112-ee1a-4cc2-928b-2c923e565b9e" />
-
-
 - **Client:** Flutter/Dart, single codebase targeting Android first
 - **Backend:** Firebase — Firestore with per-user security rules and indexes, Cloud Functions for the analysis pipeline, Storage with access rules, Data Connect
 - **AI pipeline:** screenshot/text input → server-side analysis → structured result sections rendered progressively in the app
 - **Payments:** Google Play in-app purchases
 - **Notifications:** added in v1.0.7
+
+
+## Preview 
+
+- <img width="108" height="240" alt="Screenshot_2026-12-11-13-17-47-64_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/2d9443d4-8851-46d2-86c2-712a3a9bb8dd" />
+
+- <img width="108" height="240" alt="Screenshot_2026-12-11-13-17-40-53_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/1f62f112-ee1a-4cc2-928b-2c923e565b9e" />
+
 
 ## What I learned building it
 
