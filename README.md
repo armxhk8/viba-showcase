@@ -44,11 +44,12 @@ Flutter app (Dart)
 - **Notifications:** added in v1.0.7
 
 
-## Preview 
+## Preview
 
-- <img width="108" height="240" alt="Screenshot_2026-12-11-13-17-47-64_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/2d9443d4-8851-46d2-86c2-712a3a9bb8dd" />
-
-- <img width="108" height="240" alt="Screenshot_2026-12-11-13-17-40-53_b5a5c5cb02ca09c784c5d88160e2ec24" src="https://github.com/user-attachments/assets/1f62f112-ee1a-4cc2-928b-2c923e565b9e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2d9443d4-8851-46d2-86c2-712a3a9bb8dd" width="220" alt="Viba on Google Play" />
+  <img src="https://github.com/user-attachments/assets/1f62f112-ee1a-4cc2-928b-2c923e565b9e" width="220" alt="Viba Play Store listing" />
+</p>
 
 
 ## What I learned building it
